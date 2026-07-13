@@ -1,0 +1,6 @@
+{
+  "name": "KU Payment Verification",
+  "description": "ระบบยืนยันการชำระเงิน มหาวิทยาลัยเกษตรศาสตร์ พร้อมเทคโนโลยีตรวจสอบสลิปอัตโนมัติด้วย Gemini AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
